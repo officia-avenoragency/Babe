@@ -86,6 +86,22 @@ footer a{color:#e4c4d0}
 @keyframes editorialShimmer{0%,68%{transform:translateX(-100%)}88%,100%{transform:translateX(100%)}}
 @media(prefers-reduced-motion:reduce){.hero:after{animation:none}}
 
+
+/* Brand collaborations showcase */
+.brand-work{background:linear-gradient(135deg,#f8f2f6,#eee4ef)}
+.brand-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.brand-card{min-height:190px;padding:26px 24px;display:flex;flex-direction:column;justify-content:space-between;background:rgba(255,250,253,.8);border:1px solid rgba(217,189,154,.55);box-shadow:0 12px 30px rgba(56,40,62,.06);transition:transform .3s,box-shadow .3s,border-color .3s}
+.brand-card:hover{transform:translateY(-6px);box-shadow:0 20px 42px rgba(56,40,62,.12);border-color:var(--rose)}
+.brand-card-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand-index{font-size:10px;letter-spacing:.16em;color:var(--rose-dark)}
+.brand-type{font-size:9px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);border:1px solid var(--line);padding:7px 9px;border-radius:99px}
+.brand-card h3{font:500 25px/1.2 var(--serif);margin:24px 0 8px;overflow-wrap:anywhere}
+.brand-card p{font-size:11px;line-height:1.7;color:var(--muted);margin:0}
+.brand-card a{display:inline-block;margin-top:15px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--rose-dark);border-bottom:1px solid var(--rose);padding-bottom:4px;width:max-content}
+.brand-note{font-size:11px;color:var(--muted);line-height:1.7;margin:22px 0 0}
+@media(max-width:800px){.brand-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.brand-grid{grid-template-columns:1fr}.brand-card{min-height:155px}}
+
 </style>
 </head>
 <body>
@@ -94,7 +110,7 @@ footer a{color:#e4c4d0}
  <div class="wrap nav">
   <a class="brand" href="#home">Aswathy<span>.</span></a>
   <nav class="navlinks" id="navlinks" aria-label="Main navigation">
-   <a href="#home">Home</a><a href="#about">About</a><a href="#work">My World</a><a href="#profile">Creator profile</a><a href="#collaborate">Collaborate</a>
+   <a href="#home">Home</a><a href="#about">About</a><a href="#work">My World</a><a href="#profile">Creator profile</a><a href="#brands">Brands</a><a href="#collaborate">Collaborate</a>
   </nav>
   <a class="nav-cta" href="#collaborate">Let's work together ↗</a>
   <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
@@ -149,6 +165,21 @@ footer a{color:#e4c4d0}
   </div>
  </div>
 </section>
+
+<section class="brand-work section" id="brands">
+ <div class="wrap">
+  <div class="section-head reveal"><div><div class="eyebrow">A little work, a lot of stories</div><h2>Brands I've <em>worked with.</em></h2></div><p>Some lovely collaborations and a brand shoot, brought together in one place.</p></div>
+  <div class="brand-grid">
+   <article class="brand-card reveal"><div class="brand-card-top"><span class="brand-index">01 / COLLABORATION</span><span class="brand-type">Brand collab</span></div><div><h3>Kean Club</h3><p>Creator collaboration</p></div></article>
+   <article class="brand-card reveal"><div class="brand-card-top"><span class="brand-index">02 / COLLABORATION</span><span class="brand-type">Brand collab</span></div><div><h3>Kyra Kochi</h3><p>Creator collaboration · @kyra.kochi</p></div></article>
+   <article class="brand-card reveal"><div class="brand-card-top"><span class="brand-index">03 / BRAND SHOOT</span><span class="brand-type">Shoot</span></div><div><h3>Vanaura Organics</h3><p>Created content for a brand shoot.</p><a href="https://www.instagram.com/vanaura_organics/" target="_blank" rel="noopener">View brand ↗</a></div></article>
+   <article class="brand-card reveal"><div class="brand-card-top"><span class="brand-index">04 / COLLABORATION</span><span class="brand-type">Brand collab</span></div><div><h3>Green Trends Salon</h3><p>Creator collaboration</p><a href="https://www.instagram.com/greentrendssalon/" target="_blank" rel="noopener">View brand ↗</a></div></article>
+   <article class="brand-card reveal"><div class="brand-card-top"><span class="brand-index">05 / BEAUTY</span><span class="brand-type">Brand feature</span></div><div><h3>FCL Skincare</h3><p>FCL Skincare · Fixderma Cosmetic Laboratories</p><a href="https://www.instagram.com/fclskincare/" target="_blank" rel="noopener">View brand ↗</a></div></article>
+  </div>
+  <p class="brand-note">Brand names are shown to highlight creator work and brand associations. Campaign details can be shared on request.</p>
+ </div>
+</section>
+
 <section class="profile-details section" id="profile"><div class="wrap profile-grid"><div class="profile-intro reveal"><div class="eyebrow">The creator behind the content</div><h2>A creative space with a <em>personal touch.</em></h2><p>Aswathy Lalji is a digital creator connecting with her community through visual stories, everyday experiences and a love for style. Her creator profile brings together fashion, lifestyle, beauty and moments from the places she visits.</p><div class="detail-list"><div class="detail-row"><span>Creator name</span><strong>Aswathy Lalji</strong></div><div class="detail-row"><span>Instagram</span><strong>@4swathy · 118K followers</strong></div><div class="detail-row"><span>Based in</span><strong>Kochi, Kerala · Bangalore</strong></div><div class="detail-row"><span>Instagram posts</span><strong>171 posts</strong></div><div class="detail-row"><span>YouTube</span><strong><a href="https://www.youtube.com/@4swathylalji" target="_blank" rel="noopener">@4swathylalji ↗</a></strong></div><div class="detail-row"><span>Business enquiries</span><strong><a href="mailto:aswathylalji21@gmail.com">aswathylalji21@gmail.com</a></strong></div></div></div><div class="reveal"><div class="eyebrow">Content I love creating</div><div class="pillars"><article class="pillar"><small>01 / PERSONAL STYLE</small><h3>Fashion & outfits</h3><p>Outfit inspiration, styling moments and fashion-led storytelling.</p></article><article class="pillar"><small>02 / EVERYDAY LIFE</small><h3>Lifestyle</h3><p>Daily routines, experiences, places and relatable moments.</p></article><article class="pillar"><small>03 / BEAUTY NOTES</small><h3>Beauty & care</h3><p>Beauty discoveries, product features and personal favourites.</p></article><article class="pillar"><small>04 / OUT & ABOUT</small><h3>Places & experiences</h3><p>Events, visits, travel moments and experiences worth sharing.</p></article></div></div></div></section>
 <section class="process section"><div class="wrap process-layout"><div class="process-intro reveal"><div class="eyebrow">From first hello to final post</div><h2>Good work starts with a <em>good conversation.</em></h2><p>Every collaboration begins with understanding the brand, the idea and the people the campaign is meant to reach.</p></div><div class="steps reveal"><div class="step"><span class="step-number">01</span><div><h3>Share your idea</h3><p>Send the brand, campaign objective, preferred timeline and a short brief.</p></div></div><div class="step"><span class="step-number">02</span><div><h3>Plan the collaboration</h3><p>Discuss the creative direction, deliverables, schedule, usage rights and commercials.</p></div></div><div class="step"><span class="step-number">03</span><div><h3>Create the story</h3><p>Once the brief is agreed, content is planned and produced around the campaign.</p></div></div><div class="step"><span class="step-number">04</span><div><h3>Review & publish</h3><p>Final details and approvals are aligned before the agreed content goes live.</p></div></div></div></div></section>
 <section class="faq section"><div class="wrap"><div class="section-head reveal"><div><div class="eyebrow">A few helpful details</div><h2>Before we <em>collaborate.</em></h2></div><p>Have a question about working together? Here are a few starting points.</p></div><div class="faq-list reveal"><details class="faq-item"><summary>How can a brand get in touch?</summary><p>Use the collaboration enquiry form below or email <a href="mailto:aswathylalji21@gmail.com">aswathylalji21@gmail.com</a> with your brand name, campaign brief and timeline.</p></details><details class="faq-item"><summary>What kind of collaborations are considered?</summary><p>Fashion, lifestyle, beauty, product storytelling, short-form video, event invitations and other projects that feel relevant to the creator's content.</p></details><details class="faq-item"><summary>Can we request a media kit and audience insights?</summary><p>Yes. Please request the latest media kit, audience demographics, reach and engagement insights by email. Updated platform analytics can be shared directly for your campaign review.</p></details><details class="faq-item"><summary>Where is Aswathy available for campaigns?</summary><p>Aswathy is based around Kochi and Bangalore. Share your campaign location and requirements in your enquiry to discuss availability.</p></details><details class="faq-item"><summary>How are rates and deliverables decided?</summary><p>Campaign pricing depends on the content format, number of deliverables, production requirements, timeline and usage rights. These can be discussed after reviewing the brief.</p></details></div></div></section><section class="collab section" id="collaborate">
