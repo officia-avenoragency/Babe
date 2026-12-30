@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#f8f4ef">
+<meta name="theme-color" content="#24192b">
 <meta name="description" content="Aswathy Lalji is a Kochi-based digital creator sharing fashion, lifestyle, beauty and everyday moments. Explore her work and collaborate.">
 <meta property="og:title" content="Aswathy Lalji | Digital Creator">
 <meta property="og:description" content="Stories, style and little moments. Explore Aswathy's creator portfolio and brand collaborations.">
@@ -85,9 +85,26 @@ footer a{color:#e4c4d0}
 ::selection{background:#d9bdc9;color:#241b28}
 @keyframes editorialShimmer{0%,68%{transform:translateX(-100%)}88%,100%{transform:translateX(100%)}}
 @media(prefers-reduced-motion:reduce){.hero:after{animation:none}}
+
+/* Elegant branded 3D preloader */
+#siteLoader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#4b3552 0%,#24192b 62%,#19121f 100%);color:#fff8fc;transition:opacity .75s ease,visibility .75s ease}
+#siteLoader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
+.loader-inner{text-align:center;display:grid;justify-items:center;gap:18px}
+.loader-orb{width:92px;height:92px;border-radius:50%;position:relative;background:radial-gradient(circle at 32% 25%,rgba(255,255,255,.95),rgba(217,189,154,.75) 12%,rgba(193,138,157,.48) 32%,rgba(56,40,62,.15) 68%);box-shadow:inset -12px -15px 28px rgba(18,10,24,.55),0 0 42px rgba(217,189,154,.22);animation:orbFloat 2.2s ease-in-out infinite}
+.loader-orb:before,.loader-orb:after{content:"";position:absolute;inset:-13px;border:1px solid rgba(217,189,154,.75);border-radius:50%;transform:rotateX(68deg) rotateZ(0deg);animation:orbRing 2.8s linear infinite}
+.loader-orb:after{inset:-22px;border-color:rgba(193,138,157,.48);transform:rotateY(68deg);animation-direction:reverse;animation-duration:3.8s}
+.loader-name{font:500 27px var(--serif);letter-spacing:.02em}.loader-name span{color:#d9bd9a}
+.loader-caption{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:#d9c8d5}
+.loader-track{width:150px;height:2px;background:rgba(255,255,255,.18);overflow:hidden}.loader-track span{display:block;height:100%;width:0;background:linear-gradient(90deg,#c18a9d,#d9bd9a);animation:loaderProgress 1.35s ease forwards}
+@keyframes orbFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(8deg)}}
+@keyframes orbRing{to{transform:rotateX(68deg) rotateZ(360deg)}}
+@keyframes loaderProgress{to{width:100%}}
+@media(prefers-reduced-motion:reduce){#siteLoader{transition:none}.loader-orb,.loader-orb:before,.loader-orb:after,.loader-track span{animation:none}.loader-track span{width:100%}}
+
 </style>
 </head>
 <body>
+<div id="siteLoader" role="status" aria-label="Loading Aswathy Lalji portfolio"><div class="loader-inner"><div class="loader-orb"></div><div class="loader-name">Aswathy<span>.</span></div><div class="loader-caption">A creative world is loading</div><div class="loader-track"><span></span></div></div></div>
 <div class="topline"></div>
 <header>
  <div class="wrap nav">
@@ -115,7 +132,7 @@ footer a{color:#e4c4d0}
   </div>
   <div class="hero-art reveal">
    <div class="hero-ornament"></div>
-   <div class="hero-photo-frame"><img class="hero-photo" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1000&q=88" alt="Editorial portrait representing Aswathy's creator aesthetic"></div>
+   <div class="hero-photo-frame"><img class="hero-photo" src="photo1.jpg" alt="Editorial portrait representing Aswathy's creator aesthetic"></div>
    <div class="floating-note">A little bit of everything ♡</div>
    <div class="vertical-note">Fashion · Lifestyle · Beauty</div>
   </div>
@@ -123,7 +140,7 @@ footer a{color:#e4c4d0}
 </section>
 <section class="about section" id="about">
  <div class="wrap about-grid">
-  <div class="about-image reveal"><img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=85" alt="Lifestyle portrait"></div>
+  <div class="about-image reveal"><img src="photo2.jpg" alt="Lifestyle portrait"></div>
   <div class="about-copy reveal">
    <div class="eyebrow">A little introduction</div>
    <h2>Creating moments.<br><em>Making them matter.</em></h2>
@@ -138,12 +155,13 @@ footer a{color:#e4c4d0}
  <div class="wrap">
   <div class="section-head reveal"><div><div class="eyebrow">Frames from my world</div><h2>Life, in little <em>frames.</em></h2></div><p>A glimpse into the moods, places and everyday stories that inspire my content. Visit Instagram for the latest posts and reels.</p></div>
   <div class="gallery">
-   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=750&q=82" alt="Fashion editorial look"><span class="gallery-caption">Everyday style</span></a>
-   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=750&q=82" alt="Fashion inspiration"><span class="gallery-caption">A little fashion</span></a>
-   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=750&q=82" alt="Soft lifestyle fashion"><span class="gallery-caption">Soft moments</span></a>
-   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=750&q=82" alt="Street style portrait"><span class="gallery-caption">Out and about</span></a>
-   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=750&q=82" alt="Shopping and style"><span class="gallery-caption">Style diaries</span></a>
-   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=750&q=82" alt="Travel scenery"><span class="gallery-caption">Somewhere lovely</span></a>
+   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="photo3.jpg" alt="Fashion editorial look"><span class="gallery-caption">Everyday style</span></a>
+   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="photo4.jpg" alt="Fashion inspiration"><span class="gallery-caption">A little fashion</span></a>
+   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="photo5.jpg" alt="Soft lifestyle fashion"><span class="gallery-caption">Soft moments</span></a>
+   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="photo6.jpg" alt="Street style portrait"><span class="gallery-caption">Out and about</span></a>
+   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="photo7.jpg" alt="Shopping and style"><span class="gallery-caption">Style diaries</span></a>
+   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="photo8.jpg" alt="Travel scenery"><span class="gallery-caption">Somewhere lovely</span></a>
+   <a class="gallery-item reveal" href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener"><img loading="lazy" src="photo9.jpg" alt="Aswathy Lalji creator portfolio photo"><span class="gallery-caption">A favourite moment</span></a>
   </div>
  </div>
 </section>
@@ -183,6 +201,7 @@ footer a{color:#e4c4d0}
 </main>
 <footer><div class="wrap footer-inner"><div><div class="footer-brand">Aswathy Lalji<span style="color:#c78f83">.</span></div><p>Made with warmth, creativity & a little love.</p></div><div class="footer-links"><a href="#profile">Creator profile</a><a href="#home">Back to top ↑</a><a href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener">Instagram</a><a href="mailto:aswathylalji21@gmail.com">Contact</a></div></div></footer>
 <script>
+window.addEventListener('load',()=>{const loader=document.getElementById('siteLoader');setTimeout(()=>loader.classList.add('is-hidden'),1450);setTimeout(()=>loader.remove(),2300);});
 const menuToggle=document.getElementById('menuToggle');
 const navlinks=document.getElementById('navlinks');
 menuToggle.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'✕':'☰';});
