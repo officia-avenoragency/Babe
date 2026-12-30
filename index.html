@@ -86,25 +86,9 @@ footer a{color:#e4c4d0}
 @keyframes editorialShimmer{0%,68%{transform:translateX(-100%)}88%,100%{transform:translateX(100%)}}
 @media(prefers-reduced-motion:reduce){.hero:after{animation:none}}
 
-/* Elegant branded 3D preloader */
-#siteLoader{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:radial-gradient(circle at 50% 45%,#4b3552 0%,#24192b 62%,#19121f 100%);color:#fff8fc;transition:opacity .75s ease,visibility .75s ease}
-#siteLoader.is-hidden{opacity:0;visibility:hidden;pointer-events:none}
-.loader-inner{text-align:center;display:grid;justify-items:center;gap:18px}
-.loader-orb{width:92px;height:92px;border-radius:50%;position:relative;background:radial-gradient(circle at 32% 25%,rgba(255,255,255,.95),rgba(217,189,154,.75) 12%,rgba(193,138,157,.48) 32%,rgba(56,40,62,.15) 68%);box-shadow:inset -12px -15px 28px rgba(18,10,24,.55),0 0 42px rgba(217,189,154,.22);animation:orbFloat 2.2s ease-in-out infinite}
-.loader-orb:before,.loader-orb:after{content:"";position:absolute;inset:-13px;border:1px solid rgba(217,189,154,.75);border-radius:50%;transform:rotateX(68deg) rotateZ(0deg);animation:orbRing 2.8s linear infinite}
-.loader-orb:after{inset:-22px;border-color:rgba(193,138,157,.48);transform:rotateY(68deg);animation-direction:reverse;animation-duration:3.8s}
-.loader-name{font:500 27px var(--serif);letter-spacing:.02em}.loader-name span{color:#d9bd9a}
-.loader-caption{font-size:9px;letter-spacing:.28em;text-transform:uppercase;color:#d9c8d5}
-.loader-track{width:150px;height:2px;background:rgba(255,255,255,.18);overflow:hidden}.loader-track span{display:block;height:100%;width:0;background:linear-gradient(90deg,#c18a9d,#d9bd9a);animation:loaderProgress 1.35s ease forwards}
-@keyframes orbFloat{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-8px) rotate(8deg)}}
-@keyframes orbRing{to{transform:rotateX(68deg) rotateZ(360deg)}}
-@keyframes loaderProgress{to{width:100%}}
-@media(prefers-reduced-motion:reduce){#siteLoader{transition:none}.loader-orb,.loader-orb:before,.loader-orb:after,.loader-track span{animation:none}.loader-track span{width:100%}}
-
 </style>
 </head>
 <body>
-<div id="siteLoader" role="status" aria-label="Loading Aswathy Lalji portfolio"><div class="loader-inner"><div class="loader-orb"></div><div class="loader-name">Aswathy<span>.</span></div><div class="loader-caption">A creative world is loading</div><div class="loader-track"><span></span></div></div></div>
 <div class="topline"></div>
 <header>
  <div class="wrap nav">
@@ -201,7 +185,6 @@ footer a{color:#e4c4d0}
 </main>
 <footer><div class="wrap footer-inner"><div><div class="footer-brand">Aswathy Lalji<span style="color:#c78f83">.</span></div><p>Made with warmth, creativity & a little love.</p></div><div class="footer-links"><a href="#profile">Creator profile</a><a href="#home">Back to top ↑</a><a href="https://www.instagram.com/4swathy/" target="_blank" rel="noopener">Instagram</a><a href="mailto:aswathylalji21@gmail.com">Contact</a></div></div></footer>
 <script>
-window.addEventListener('load',()=>{const loader=document.getElementById('siteLoader');setTimeout(()=>loader.classList.add('is-hidden'),1450);setTimeout(()=>loader.remove(),2300);});
 const menuToggle=document.getElementById('menuToggle');
 const navlinks=document.getElementById('navlinks');
 menuToggle.addEventListener('click',()=>{const open=navlinks.classList.toggle('open');menuToggle.setAttribute('aria-expanded',String(open));menuToggle.textContent=open?'✕':'☰';});
